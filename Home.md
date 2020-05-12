@@ -1,4 +1,4 @@
-Welcome to the Food-Order wiki!
+# Welcome to the Food-Order wiki!
 
 The Food order app is used to order the coffee. it consists of two ingredients Hazelnuts and Chocolate. There is a quantity control input field where user can insert his desired quantity.
 
